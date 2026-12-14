@@ -266,3 +266,9 @@ heading: "Родители: удалённый доступ"
 layout: picture
 image: /img/slide-37.jpg
 ---
+
+---
+layout: shot
+---
+
+<FinalSlide />
