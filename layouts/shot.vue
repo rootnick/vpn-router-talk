@@ -7,6 +7,7 @@ defineProps<{
   fit?: 'contain' | 'crop'
   dark?: boolean
   wide?: boolean
+  note?: string
 }>()
 const base = import.meta.env.BASE_URL
 const src = (p: string) => base + p.replace(/^\//, '')
@@ -24,6 +25,7 @@ const linkLabel = (u?: string) => (u || '').replace(/^https?:\/\//, '').replace(
       <img v-if="image" :src="src(image)" alt="" />
       <slot v-else />
     </div>
+    <p v-if="note" class="note">{{ note }}</p>
   </div>
 </template>
 
@@ -95,5 +97,16 @@ h1 {
   max-height: none;
   height: auto;
   border-radius: 0;
+}
+
+.note {
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  background: #111214;
+  border-radius: 0 8px 8px 0;
+  font-size: 16px;
+  line-height: 1.35;
+  color: #c9cbd1;
 }
 </style>

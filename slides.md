@@ -42,6 +42,7 @@ layout: shot
 heading: "Что такое openWRT"
 link: https://toh.openwrt.org/
 image: /img/slide-06.jpg
+note: "Зайди, найди свою модель и проверь ревизию: от неё зависит, можно ли прошивать"
 ---
 
 ---
@@ -87,6 +88,15 @@ fit: crop
 
 ---
 layout: shot
+heading: "Что такое Forkop"
+caption: "Программа на роутере, которая сама решает, куда пустить трафик"
+note: "Forkop — форк проекта Podkop. Открытый код, работает на sing‑box"
+---
+
+<ForkopSort />
+
+---
+layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 wide: true
 ---
@@ -97,12 +107,14 @@ wide: true
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-14.png
+note: "Система → ПО: установи ttyd и luci-app-ttyd, это терминал роутера в браузере"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-15.png
+note: "Службы → Терминал, логин root, пароль от роутера"
 ---
 
 ---
@@ -122,42 +134,49 @@ link: https://ushan0v.github.io/forkop/
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-18.png
+note: "В терминале выполни: sh <(wget -O - https://raw.githubusercontent.com/ushan0v/forkop/main/install.sh)"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-19.png
+note: "Службы → Forkop Секции добавить: имя Direct_RU, действие Bypass"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-20.png
+note: "Условия: домены .ru, .рф, .su, .by и встроенный список RU Only"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-21.png
+note: "Вторая секция Main: действие Connection, выбери свой туннель"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-22.png
+note: "Условия: 0.0.0.0/0, то есть весь остальной трафик"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-23.png
+note: "Правила идут сверху вниз: Direct_RU выше Main"
 ---
 
 ---
 layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-24.png
+note: "Статус → Запустить, потом Запустить диагностику"
 ---
 
 ---
@@ -165,6 +184,7 @@ layout: shot
 heading: "VPN на роутере: умная маршрутизация"
 image: /img/slide-26.png
 link: https://ipleak.net/
+note: "Открой ipleak.net: адрес должен быть адресом VPN"
 ---
 
 ---
@@ -191,12 +211,14 @@ caption: "Даём компьютеру второй IP-адрес"
 layout: shot
 heading: "Отдельный маршрут"
 image: /img/slide-30.png
+note: "qBittorrent → Advanced → адрес для привязки: 192.168.1.181"
 ---
 
 ---
 layout: shot
 heading: "Отдельный маршрут"
 image: /img/slide-31.png
+note: "Новая секция Direct_TRN. Действие: Bypass. Вкладка «Условия» → «Весь трафик устройств»: 192.168.1.181"
 ---
 
 ---
@@ -209,6 +231,7 @@ image: /img/slide-32.png
 layout: shot
 heading: "Отдельный маршрут"
 image: /img/slide-33.png
+note: "Настройки → Торренты напрямую: торрент-трафик идёт мимо прокси"
 ---
 
 ---
@@ -272,3 +295,12 @@ layout: shot
 ---
 
 <FinalSlide />
+
+---
+layout: shot
+heading: "Спроси у Claude"
+link: https://rootnick.github.io/vpn-router-talk/prompt.html
+note: "Claude не видит твой роутер: команды выполняешь ты и присылаешь результат. Ключи и подписки не отправляй."
+---
+
+<AskSlide />

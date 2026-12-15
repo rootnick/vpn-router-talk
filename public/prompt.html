@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Промпт: настроить роутер OpenWrt с помощью ИИ</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 20px; background: #050505; color: #f4f1ee; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { color: #ff751f; font-size: 24px; }
+  p { color: #9a9a9a; }
+  button { width: 100%; padding: 14px 20px; border: 0; border-radius: 10px; background: #ff751f; color: #050505; font: 700 17px system-ui, sans-serif; }
+  pre { white-space: pre-wrap; margin-top: 16px; padding: 16px; border: 1px solid #26272b; border-radius: 12px; background: #111214; font: 14px/1.5 ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Промпт для Claude или ChatGPT</h1>
+  <p>Нажми кнопку, открой новый чат, вставь текст и напиши «поехали».</p>
+  <button id="copy">Скопировать промпт</button>
+  <pre id="text">Загружаю…</pre>
+</main>
+<script>
+  const pre = document.getElementById('text');
+  const btn = document.getElementById('copy');
+  fetch('prompt.txt').then(r => r.text()).then(t => { pre.textContent = t; });
+  btn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(pre.textContent);
+      btn.textContent = 'Скопировано';
+    } catch (e) {
+      btn.textContent = 'Выдели текст ниже и скопируй вручную';
+    }
+  });
+</script>
+</body>
+</html>
