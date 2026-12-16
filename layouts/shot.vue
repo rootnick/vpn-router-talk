@@ -86,11 +86,20 @@ h1 {
 }
 /* длинные скриншоты: показываем верх, низ плавно уходит в фон */
 .stage.crop {
+  position: relative;
   align-items: flex-start;
   overflow: hidden;
   border-radius: var(--radius);
-  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+}
+.stage.crop::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 22%;
+  background: linear-gradient(to bottom, rgba(5, 5, 5, 0), var(--bg));
+  pointer-events: none;
 }
 .stage.crop img {
   width: 100%;

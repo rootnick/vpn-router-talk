@@ -292,15 +292,19 @@ image: /img/slide-37.jpg
 
 ---
 layout: shot
----
-
-<FinalSlide />
-
----
-layout: shot
 heading: "Спроси у Claude"
 link: https://rootnick.github.io/vpn-router-talk/prompt.html
 note: "Claude не видит твой роутер: команды выполняешь ты и присылаешь результат. Ключи и подписки не отправляй."
 ---
 
 <AskSlide />
+
+---
+layout: shot
+---
+
+<FinalSlide />
+
+---
+layout: thanks
+---
