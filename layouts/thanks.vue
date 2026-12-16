@@ -4,6 +4,7 @@
       <span>Спасибо</span>
       <span>за внимание</span>
     </h1>
+    <slot />
   </div>
 </template>
 
@@ -11,6 +12,7 @@
 .thanks {
   height: 100%;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: var(--bg);
@@ -27,7 +29,7 @@ h1 {
   line-height: 1.12;
   text-transform: uppercase;
   text-align: center;
-  color: #dcdcdc;
+  color: var(--accent);
   -webkit-text-stroke: 2px #7d7d7d;
   paint-order: stroke fill;
 }

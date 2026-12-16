@@ -300,11 +300,7 @@ note: "Claude не видит твой роутер: команды выполн
 <AskSlide />
 
 ---
-layout: shot
+layout: thanks
 ---
 
 <FinalSlide />
-
----
-layout: thanks
----
